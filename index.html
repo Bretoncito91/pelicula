@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cartelera de Cine</title>
+<link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+<header>
+  <h1>Cartelera de Cine</h1>
+</header>
+
+<nav>
+  <button class="nav-btn" data-section="inicio">Inicio</button>
+  <button class="nav-btn" data-section="cartelera">Cartelera</button>
+  <button class="nav-btn" data-section="promociones">Promociones</button>
+</nav>
+
+<section id="inicio" class="section" style="display: block;">
+  <h2>Bienvenido a la cartelera</h2>
+  <p>Explora las mejores películas del momento.</p>
+</section>
+
+<section id="cartelera" class="section" style="display: none;">
+  <h2>Sugerencia de peliculas</h2>
+  <div class="contenedor-peliculas">
+
+    <div class="pelicula">
+      <img src="avatar el camino del agua.jpg" alt="Avatar" />
+      <h3>Avatar: El Camino del Agua</h3>
+      <button class="info-button" data-movie="avatar">Más información</button>
+      <div class="detalle-info" style="display:none;">
+        <p>Jake Sully y Ney'tiri han formado una familia y están haciendo todo lo posible para permanecer juntos. Sin embargo, deberán salir y explorar las regiones de Pandora cuando reaparece una vieja amenaza.</p>
+      </div>
+    </div>
+
+    <div class="pelicula">
+      <img src="top-gun-maverick.jpg" alt="Top Gun" />
+      <h3>Top Gun: Maverick</h3>
+      <button class="info-button" data-movie="topgun">Más información</button>
+      <div class="detalle-info" style="display:none;">
+        <p>Después de más de treinta años de servicio como uno de los mejores aviadores de la Armada, Pete "Maverick" Mitchell está donde pertenece, superando los límites como un valiente piloto de pruebas y evitando el ascenso de rango que lo castigaría.</p>
+      </div>
+    </div>
+
+    <div class="pelicula">
+      <img src="Jurassic World.jpeg" alt="Jurassic World" />
+      <h3>Jurassic World: Dominion</h3>
+      <button class="info-button" data-movie="jurassic">Más información</button>
+      <div class="detalle-info" style="display:none;">
+        <p>Cuatro años después de la destrucción de Isla Nublar, los dinosaurios ahora viven (y cazan) junto a los humanos en todo el mundo...</p>
+      </div>
+    </div>
+
+    <div class="pelicula">
+      <img src="Minions.jpg" alt="Minions" />
+      <h3>Minions: Nace un Villano</h3>
+      <button class="info-button" data-movie="minions">Más información</button>
+      <div class="detalle-info" style="display:none;">
+        <p>En el corazón de la década de 1970, en medio de una avalancha de jeans acampañados y flower power, Gru está creciendo en los suburbios...</p>
+      </div>
+    </div>
+
+    <div class="pelicula">
+      <img src="the flash.jpg" alt="the flash" />
+      <h3>The Flash</h3>
+      <button class="info-button" data-movie="flash">Más información</button>
+      <div class="detalle-info" style="display:none;">
+        <p>Barry Allen usa su súper velocidad para cambiar el pasado, pero su intento de salvar a su familia crea un mundo sin superhéroes...</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="promociones" class="section" style="display: none;">
+  <h2>Promociones</h2>
+  <p>Descuentos y promociones especiales.</p>
+</section>
+
+<div id="movie-modal" class="modal" style="display:none;">
+  <div class="modal-content">
+    <span class="close-button">&times;</span>
+    <h2 id="movie-title"></h2>
+    <img id="movie-image" src="" alt="Movie Poster">
+    <p id="movie-description"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
